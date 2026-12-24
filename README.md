@@ -80,7 +80,6 @@ A collaborative C++98 HTTP/1.1 server with a single non-blocking `poll()` event 
 | [C++ Modules](https://github.com/abdoihlane/CPP-MODULES) | Object-oriented programming, templates, STL and merge-insertion sorting |
 | [Minitalk](https://github.com/abdoihlane/minitalk) | Unix signals, IPC and bit-level encoding |
 | [Cat Run](https://github.com/abdoihlane/2D-game) | SFML arcade game prototype, gravity and collision states |
-| [Minishell parsing lab](https://github.com/abdoihlane/testsmini) | Tokenization, syntax and parser experimentation |
 
 ## Toolbox
 
