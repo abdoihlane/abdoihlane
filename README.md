@@ -75,7 +75,7 @@ A collaborative C++98 HTTP/1.1 server with a single non-blocking `poll()` event 
 | Repository | What I practiced |
 | :--- | :--- |
 | [Inception](https://github.com/abdoihlane/INCEPTION) | Docker Compose, NGINX/TLS, WordPress, MariaDB and persistence |
-| [Minishell](https://github.com/abdoihlane/allooo) | Unix processes, pipes, redirections, parsing, signals and built-ins (team project) |
+| [Minishell](https://github.com/abdoihlane/minishell) | Unix processes, pipes, redirections, parsing, signals and built-ins (team project) |
 | [Philosophers](https://github.com/abdoihlane/philosophers) | Threads, mutexes, shared resources and timed simulation |
 | [C++ Modules](https://github.com/abdoihlane/CPP-MODULES) | Object-oriented programming, templates, STL and merge-insertion sorting |
 | [Minitalk](https://github.com/abdoihlane/minitalk) | Unix signals, IPC and bit-level encoding |
