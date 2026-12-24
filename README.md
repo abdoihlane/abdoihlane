@@ -60,12 +60,12 @@ A collaborative C++98 HTTP/1.1 server with a single non-blocking `poll()` event 
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/abdoihlane/3D-game"><img src="https://raw.githubusercontent.com/abdoihlane/3D-game/main/docs/level-layout.svg" alt="Cub3D source map diagram" width="100%"></a>
-      <br><strong><a href="https://github.com/abdoihlane/3D-game">Cub3D</a></strong><br>Raycasting, textures, movement and map parsing in C.<br><sub>Diagram from actual map source · collaborative project</sub>
+      <a href="https://github.com/abdoihlane/3D-game"><img src="https://raw.githubusercontent.com/abdoihlane/3D-game/main/docs/gameplay.jpg" alt="Actual Cub3D gameplay showing textured corridor and minimap" width="100%"></a>
+      <br><strong><a href="https://github.com/abdoihlane/3D-game">Cub3D</a></strong><br>Raycasting, textures, movement and map parsing in C.<br><sub>Actual running gameplay · collaborative project</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/abdoihlane/so_long"><img src="https://raw.githubusercontent.com/abdoihlane/so_long/main/docs/level-preview.jpg" alt="so_long maze assembled from real project sprites" width="100%"></a>
-      <br><strong><a href="https://github.com/abdoihlane/so_long">so_long</a></strong><br>Tile-based exploration with MiniLibX.<br><sub>Preview assembled from bundled game assets</sub>
+      <a href="https://github.com/abdoihlane/so_long"><img src="https://raw.githubusercontent.com/abdoihlane/so_long/main/docs/gameplay.png" alt="Actual so_long gameplay on compact 10 × 6 map" width="100%"></a>
+      <br><strong><a href="https://github.com/abdoihlane/so_long">so_long</a></strong><br>Tile-based exploration with MiniLibX.<br><sub>Actual running gameplay · compact demo map</sub>
     </td>
   </tr>
 </table>
