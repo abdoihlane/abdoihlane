@@ -64,7 +64,7 @@ A collaborative C++98 HTTP/1.1 server with a single non-blocking `poll()` event 
       <br><strong><a href="https://github.com/abdoihlane/3D-game">Cub3D</a></strong><br>Raycasting, textures, movement and map parsing in C.<br><sub>Actual running gameplay · collaborative project</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/abdoihlane/so_long"><img src="assets/so-long-gameplay.png" alt="Actual so_long gameplay on compact 10 × 6 map" width="100%"></a>
+      <a href="https://github.com/abdoihlane/so_long"><img src="assets/so-long-gameplay.jpg" alt="Actual so_long gameplay on compact 10 × 6 map" width="100%"></a>
       <br><strong><a href="https://github.com/abdoihlane/so_long">so_long</a></strong><br>Tile-based exploration with MiniLibX.<br><sub>Actual running gameplay · compact demo map</sub>
     </td>
   </tr>
